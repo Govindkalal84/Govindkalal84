@@ -128,14 +128,15 @@
   <tr>
     <td width="50%" valign="top">
       <h3>💈 <a href="https://github.com/Govindkalal84/Salon-Service-Project">Salon Service Booking Platform</a></h3>
-      <p><em>Enterprise microservices booking platform with real-time slot scheduling and multi-tenant management.</em></p>
+      <p><em>Enterprise microservices booking platform with real-time slot scheduling, OAuth2 auth, and marketplace payments.</em></p>
       <ul>
-        <li><strong>Architecture:</strong> Distributed Microservices (API Gateway, Eureka, Booking, Category, Payment, Salon, Service Offering, User, RabbitMQ Notifications).</li>
+        <li><strong>Architecture:</strong> 10 Spring Boot microservices (API Gateway, Eureka, Booking, Category, Payment, Review, Salon, Service Offering, User, RabbitMQ Notifications) + React 19 / TypeScript frontend.</li>
         <li><strong>Key Highlights:</strong>
           <ul>
-            <li>Concurrency-safe scheduling with <code>@Transactional</code> isolation & row-level locking (0 double-booking collisions).</li>
-            <li>Asynchronous alert dispatch via <strong>RabbitMQ</strong> message queues.</li>
-            <li>Containerized end-to-end with <strong>Docker & Docker Compose</strong>.</li>
+            <li>Concurrency-safe scheduling with <code>@Transactional</code> isolation &amp; row-level locking (0 double-booking collisions).</li>
+            <li>Multi-provider <strong>OAuth2 social login</strong> (Google, GitHub, LinkedIn) with Customer/Salon Owner role selection &amp; HS256 JWT fallback.</li>
+            <li><strong>Razorpay &amp; PhonePe UPI QR</strong> checkout with three-party marketplace escrow &amp; multi-split owner settlements.</li>
+            <li>Asynchronous alert dispatch via <strong>RabbitMQ (CloudAMQP SSL)</strong>, containerized with Docker &amp; deployed on Render + Vercel.</li>
           </ul>
         </li>
         <li>🔗 <strong><a href="https://salon-service-project.vercel.app">Live Demo</a></strong> • 📁 <strong><a href="https://github.com/Govindkalal84/Salon-Service-Project">Repository</a></strong></li>
