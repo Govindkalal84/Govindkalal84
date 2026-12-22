@@ -32,7 +32,8 @@
   <tr>
     <td width="20%"><strong>Languages</strong></td>
     <td>
-      <img src="https://img.shields.io/badge/Java_17-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17"/>
+      <img src="https://img.shields.io/badge/Java_17_%2F_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java 17 / 21"/>
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
       <img src="https://img.shields.io/badge/JavaScript_ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
       <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
@@ -47,6 +48,8 @@
       <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Data JPA"/>
       <img src="https://img.shields.io/badge/Hibernate_ORM-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate"/>
       <img src="https://img.shields.io/badge/Spring_Security_JWT-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"/>
+      <img src="https://img.shields.io/badge/OAuth2-4285F4?style=flat-square&logo=auth0&logoColor=white" alt="OAuth2"/>
+      <img src="https://img.shields.io/badge/WebSocket-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSocket"/>
       <img src="https://img.shields.io/badge/Spring_Cloud_Gateway-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Cloud"/>
       <img src="https://img.shields.io/badge/Netflix_Eureka-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Eureka"/>
       <img src="https://img.shields.io/badge/gRPC-244c5a?style=flat-square&logo=google&logoColor=white" alt="gRPC"/>
@@ -64,7 +67,9 @@
   <tr>
     <td><strong>Frontend</strong></td>
     <td>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
       <img src="https://img.shields.io/badge/React.js-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+      <img src="https://img.shields.io/badge/Lightweight_Charts-2962FF?style=flat-square&logo=tradingview&logoColor=white" alt="Lightweight Charts"/>
       <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
       <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
       <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat-square&logo=axios&logoColor=white" alt="Axios"/>
@@ -101,6 +106,25 @@
 ### 🌟 Featured Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>📈 <a href="https://github.com/Govindkalal84/tradingview-web-site">TradingView Web Platform</a></h3>
+      <p><em>Real-time full-stack financial charting & market data platform built on distributed Spring Boot microservices and Next.js.</em></p>
+      <ul>
+        <li><strong>Architecture:</strong> 6 Spring Boot microservices (<code>service-registry</code>, <code>api-gateway</code>, <code>auth-user-service</code>, <code>history-service</code>, <code>market-streaming-service</code>, <code>market-ingestion-service</code>) + Next.js 16 / React 19 / TypeScript frontend.</li>
+        <li><strong>Key Highlights:</strong>
+          <ul>
+            <li>Live Binance WebSocket ingestion (<code>kline_1m</code>) fanned out over WebSockets (<code>/ws/market</code>) through Spring Cloud Gateway WebFlux.</li>
+            <li>TradingView UDF-compatible REST APIs backed by PostgreSQL with Hibernate JDBC batching (<code>batch_size: 1000</code>).</li>
+            <li>Multi-provider <strong>OAuth2 authentication</strong> (Google, GitHub, LinkedIn) with signed JWT sessions.</li>
+            <li>Interactive <strong>Lightweight Charts</strong> terminal featuring 6 chart styles, 7 indicators (EMA, SMA, Bollinger Bands, RSI, FVG, Volume), Fibonacci &amp; position drawing tools, and persistent watchlists.</li>
+          </ul>
+        </li>
+        <li><strong>Tech Stack:</strong> Java 21, Spring Boot, Spring Cloud Gateway, Eureka, PostgreSQL, WebSocket, OAuth2/JWT, Docker, Next.js, TypeScript, Tailwind CSS, Lightweight Charts.</li>
+        <li>📁 <strong><a href="https://github.com/Govindkalal84/tradingview-web-site">Repository</a></strong></li>
+      </ul>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>💈 <a href="https://github.com/Govindkalal84/Salon-Service-Project">Salon Service Booking Platform</a></h3>
