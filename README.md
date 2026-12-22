@@ -121,7 +121,7 @@
           </ul>
         </li>
         <li><strong>Tech Stack:</strong> Java 21, Spring Boot, Spring Cloud Gateway, Eureka, PostgreSQL, WebSocket, OAuth2/JWT, Docker, Next.js, TypeScript, Tailwind CSS, Lightweight Charts.</li>
-        <li>📁 <strong><a href="https://github.com/Govindkalal84/tradingview-web-site">Repository</a></strong></li>
+        <li>🔗 <strong><a href="https://tradingview-web-site-qrle.vercel.app/">Live Demo</a></strong> • 📁 <strong><a href="https://github.com/Govindkalal84/tradingview-web-site">Repository</a></strong></li>
       </ul>
     </td>
   </tr>
